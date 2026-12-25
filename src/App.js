@@ -12,6 +12,11 @@ import MakePdf from './Pages/MakePdf';
 import VideoConverter from './Pages/VideoConverter';
 import ImageGenerator from './Pages/ImageGenerator';
 import ResumeBuilder from './Pages/ResumeBuilder';
+import UrlUtmTool from './Pages/UrlUtmTool';
+import Chat60Page from './Pages/Chat60Page';
+
+
+
 import './App.css';
 
 function App() {
@@ -37,7 +42,9 @@ function App() {
            <Route path="/image-gen" element={<ImageGenerator />} />
            <Route path="/VideoConverter" element={<VideoConverter />} />
           <Route path="/ResumeBuilder" element={<ResumeBuilder />} />
-         
+       <Route path="/url-utm" element={<UrlUtmTool/>} />
+       <Route path="/chat-60" element={<Chat60Page />} />
+
 
           </Routes>
         </div>
